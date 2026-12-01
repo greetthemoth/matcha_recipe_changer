@@ -31,7 +31,6 @@ namespace Minecraft_Recipe_Change
             MakeButtonRecipes();
             MakeLeverRecipes();
 
-            // does not add fireplace, button, lever, or pressure plate recipes
 
         }
 
