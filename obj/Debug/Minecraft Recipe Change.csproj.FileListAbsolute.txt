@@ -1,0 +1,13 @@
+C:\Users\mothp\OneDrive\Documents\GitHub\Minecraft Recipe Change\obj\Debug\Minecraft Recipe Change.csproj.AssemblyReference.cache
+C:\Users\mothp\OneDrive\Documents\GitHub\Minecraft Recipe Change\obj\Debug\Minecraft_Recipe_Change.Form1.resources
+C:\Users\mothp\OneDrive\Documents\GitHub\Minecraft Recipe Change\obj\Debug\Minecraft_Recipe_Change.Properties.Resources.resources
+C:\Users\mothp\OneDrive\Documents\GitHub\Minecraft Recipe Change\obj\Debug\Minecraft Recipe Change.csproj.GenerateResource.cache
+C:\Users\mothp\OneDrive\Documents\GitHub\Minecraft Recipe Change\obj\Debug\Minecraft Recipe Change.csproj.CoreCompileInputs.cache
+C:\Users\mothp\OneDrive\Documents\GitHub\Minecraft Recipe Change\bin\Debug\Minecraft Recipe Change.exe.config
+C:\Users\mothp\OneDrive\Documents\GitHub\Minecraft Recipe Change\bin\Debug\Minecraft Recipe Change.exe
+C:\Users\mothp\OneDrive\Documents\GitHub\Minecraft Recipe Change\bin\Debug\Minecraft Recipe Change.pdb
+C:\Users\mothp\OneDrive\Documents\GitHub\Minecraft Recipe Change\bin\Debug\Newtonsoft.Json.dll
+C:\Users\mothp\OneDrive\Documents\GitHub\Minecraft Recipe Change\bin\Debug\Newtonsoft.Json.xml
+C:\Users\mothp\OneDrive\Documents\GitHub\Minecraft Recipe Change\obj\Debug\Minecraft Recipe Change.csproj.CopyComplete
+C:\Users\mothp\OneDrive\Documents\GitHub\Minecraft Recipe Change\obj\Debug\Minecraft Recipe Change.exe
+C:\Users\mothp\OneDrive\Documents\GitHub\Minecraft Recipe Change\obj\Debug\Minecraft Recipe Change.pdb
